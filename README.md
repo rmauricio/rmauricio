@@ -1,11 +1,10 @@
-<!-- Banner -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Richard%20Mauricio%20Cabrera&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=RF%20Planning%20%26%20Optimization%20%E2%80%A2%20Geo%20Data%20Analytics&descAlignY=58&descSize=18" alt="Richard Mauricio Cabrera"/>
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2C9FD9&center=true&vCenter=true&width=640&lines=Ingeniero+de+Telecomunicaciones+%F0%9F%93%A1;RF+Planning+%26+Optimization+%7C+2G+3G+4G+5G+%26+Open+RAN;Python+%E2%80%A2+QGIS+%E2%80%A2+PostgreSQL%2FPostGIS+%E2%80%A2+Airflow;MBA+%E2%80%A2+Scrum+%E2%80%A2+CCNA;Data-driven+network+optimization+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2C9FD9&center=true&vCenter=true&width=640&lines=Ingeniero+de+Telecomunicaciones+%F0%9F%93%A1;RF+Planning+%26+Optimization+%7C+2G+3G+LTE+FDD%2FTDD;Nokia+%E2%80%A2+Huawei+%E2%80%A2+ZTE;Python+%E2%80%A2+QGIS+%E2%80%A2+PostgreSQL%2FPostGIS+%E2%80%A2+Airflow;MBA+%E2%80%A2+Scrum+%E2%80%A2+CCNA;Data-driven+network+optimization+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
@@ -39,7 +38,7 @@ He diseñado y optimizado redes **2G/3G/LTE FDD-TDD** con equipos **Nokia, Huawe
 <td width="42%" valign="top" align="center">
   <img src="profile.PNG" alt="Mapas de cobertura RF y drive test en QGIS" width="100%"/>
   <br/>
-  <sub><i>Cobertura RF y drive test visualizados en QGIS</i></sub>
+  <sub><i>Predicción de cobertura y drive test</i></sub>
 </td>
 </tr>
 </table>
@@ -76,9 +75,10 @@ He diseñado y optimizado redes **2G/3G/LTE FDD-TDD** con equipos **Nokia, Huawe
 <p>
   <img src="https://img.shields.io/badge/GSM-2G-F2C94C?style=flat-square" alt="GSM"/>
   <img src="https://img.shields.io/badge/UMTS-3G-2D9CDB?style=flat-square" alt="UMTS"/>
-  <img src="https://img.shields.io/badge/LTE-4G-9B51E0?style=flat-square" alt="LTE"/>
-  <img src="https://img.shields.io/badge/NR-5G-27AE60?style=flat-square" alt="5G NR"/>
-  <img src="https://img.shields.io/badge/Open%20RAN-O--RAN-0B7285?style=flat-square" alt="Open RAN"/>
+  <img src="https://img.shields.io/badge/LTE-FDD%20%2F%20TDD-9B51E0?style=flat-square" alt="LTE FDD/TDD"/>
+  <img src="https://img.shields.io/badge/VoLTE-4G-6C3483?style=flat-square" alt="VoLTE"/>
+  <img src="https://img.shields.io/badge/5G-formaci%C3%B3n-27AE60?style=flat-square" alt="5G (formación)"/>
+  <img src="https://img.shields.io/badge/Open%20RAN-formaci%C3%B3n-0B7285?style=flat-square" alt="Open RAN (formación)"/>
 </p>
 
 | Área | Herramientas |
@@ -98,6 +98,7 @@ He diseñado y optimizado redes **2G/3G/LTE FDD-TDD** con equipos **Nokia, Huawe
   <img src="https://img.shields.io/badge/SQL%20(DDL%2FDML)-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
   <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
 </p>
 
 **GIS & bases de datos / GIS & databases**
@@ -120,10 +121,8 @@ He diseñado y optimizado redes **2G/3G/LTE FDD-TDD** con equipos **Nokia, Huawe
   <img src="https://img.shields.io/badge/QlikView-009848?style=for-the-badge&logo=qlik&logoColor=white" alt="QlikView"/>
 </p>
 
-**ML & infraestructura / ML & infrastructure**
+**Infraestructura / Infrastructure**
 <p>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
   <img src="https://img.shields.io/badge/Rocky%20Linux-10B981?style=for-the-badge&logo=rockylinux&logoColor=white" alt="Rocky Linux"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
@@ -136,6 +135,7 @@ He diseñado y optimizado redes **2G/3G/LTE FDD-TDD** con equipos **Nokia, Huawe
   <img src="https://img.shields.io/badge/MBA-Business-8E44AD?style=for-the-badge" alt="MBA"/>
   <img src="https://img.shields.io/badge/Cisco-CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="CCNA"/>
   <img src="https://img.shields.io/badge/Technical%20Leadership-555555?style=for-the-badge" alt="Technical Leadership"/>
+  <img src="https://img.shields.io/badge/MS%20Project-31752F?style=for-the-badge" alt="MS Project"/>
 </p>
 
 ---
@@ -195,7 +195,6 @@ Integrar la ingeniería de **redes móviles** con **análisis de datos, GIS y au
   <img src="https://streak-stats.demolab.com?user=rmauricio&theme=transparent&hide_border=true&locale=es&ring=2C9FD9&fire=2C9FD9&currStreakLabel=2C9FD9" alt="GitHub streak"/>
 </p>
 
-<!-- La animación de contribuciones se genera con .github/workflows/snake.yml (rama "output"). -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rmauricio/rmauricio/output/github-snake-dark.svg"/>
