@@ -170,12 +170,7 @@ To integrate my expertise in **telecommunications** with advanced **data analyti
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rmauricio&show_icons=true&locale=en&theme=transparent&hide_border=true&title_color=2C9FD9&icon_color=2C9FD9" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rmauricio&layout=compact&theme=transparent&hide_border=true&title_color=2C9FD9" alt="Top languages"/>
-</p>
+## 📊 GitHub Activity
 
 <p align="center">
   <picture>
