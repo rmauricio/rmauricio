@@ -6,7 +6,7 @@
 
 <img src="profile.PNG" alt="Coverage prediction and drive test maps" width="100%"/>
 
-### 📡 Senior Radio Network Quality Engineer @ TIGO (Millicom) | Telecommunications Engineer | MBA | Data Analytics for RAN
+### 📡 Senior Radio Network Quality Engineer | Telecommunications Engineer | MBA | Data Analytics for RAN
 
 <p>
   <a href="https://www.linkedin.com/in/mauricio-cabrera-arias-361a4246"><img src="https://img.shields.io/badge/LinkedIn-Mauricio%20Cabrera%20Arias-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -28,11 +28,11 @@
 
 ## 🌟 About Me
 
-I am a **Telecommunications Engineer with an MBA** and **14+ years** in mobile networks, specialized in **Radio Access Planning and Optimization** for **2G/3G/LTE FDD-TDD** networks with **Nokia, Huawei and ZTE**.
+I am a **Telecommunications Engineer with an MBA** and **14+ years** in mobile networks, specialized in **Radio Access Planning and Optimization** for **2G/3G/LTE FDD-TDD** networks with **Nokia, Huawei, ZTE and Ericsson **.
 
 I improve KPIs and coverage through drive tests, parameter tuning, capacity analysis and process automation, and I have handled CAPEX/OPEX planning and critical issues for VIP and B2B customers. I bring data into network optimization with **Python, PostgreSQL/PostGIS, Apache Airflow, Apache Superset, Tableau and QGIS**, and I build my own tools for RF engineers.
 
-> 🇪🇸 Ingeniero de Telecomunicaciones con MBA y más de 14 años en planificación y optimización de redes móviles 2G/3G/LTE (Nokia, Huawei, ZTE). Uno la ingeniería RF con el análisis de datos y la automatización: Python, PostGIS, Airflow, Superset y QGIS.
+> Ingeniero de Telecomunicaciones con MBA y más de 14 años en planificación y optimización de redes móviles 2G/3G/LTE (Nokia, Huawei, ZTEy Ericcson). Uno la ingeniería RF con el análisis de datos y la automatización: Python, PostGIS, Airflow, Superset y QGIS.
 
 ---
 
